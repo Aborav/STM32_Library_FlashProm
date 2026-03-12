@@ -5,7 +5,7 @@
  *      Author: aborav
  */
 
-#include "STM32_Library_Flashprom/M_Flashprom.h"
+#include "FlashProm/M_Flashprom.h"
 
 /*
  * @brief Write array to MCU flash
